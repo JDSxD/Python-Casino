@@ -1,6 +1,6 @@
 from Slot import *
 # from BlackJack import *
-# from HeadsOrTails import *
+from HeadsOrTails import *
 
 def main():
     while True:
@@ -19,7 +19,7 @@ def main():
             case "2":
                 print("21")
             case "3":
-                print("Heads/tails")
+                HeadsOrTails(100)
             case "4":
                 break
             case _:

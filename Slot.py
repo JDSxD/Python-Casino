@@ -36,6 +36,10 @@ def Slot(money):
                     time.sleep(1)
                     os.system('cls' if os.name == 'nt' else 'clear')
                     continue
+                if bet <= 0:
+                    print("Bet must be greater then zero.")
+                    time.sleep(1)
+                    os.system('cls' if os.name == 'nt' else 'clear')                    
                 money -= bet
 
                 s1, s2, s3 = random.choice(symbols), random.choice(symbols), random.choice(symbols)
