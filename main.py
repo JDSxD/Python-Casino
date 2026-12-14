@@ -1,5 +1,5 @@
 from Slot import *
-# from BlackJack import *
+from BlackJack import *
 from HeadsOrTails import *
 
 def main():
@@ -17,10 +17,11 @@ def main():
             case "1":
                 Slot(100)
             case "2":
-                print("21")
+                BlackJack(100)
             case "3":
                 HeadsOrTails(100)
             case "4":
+                print("Bye!")
                 break
             case _:
                 print("Escolha invalida!")

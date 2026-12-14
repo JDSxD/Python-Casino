@@ -23,7 +23,7 @@ def HeadsOrTails(money):
             os.system('cls' if os.name == 'nt' else 'clear')
             continue
         if bet <= 0:
-            print("Bet must be Greater then zero!")
+            print("Bet must be Greater than zero!")
             time.sleep(1)
             os.system('cls' if os.name == 'nt' else 'clear')
             continue
