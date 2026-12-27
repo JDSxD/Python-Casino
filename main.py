@@ -1,6 +1,9 @@
 from Slot import *
 from BlackJack import *
 from HeadsOrTails import *
+from ridethebus import *
+
+# Don't gamble PLS i do not suport this!
 
 def main():
     while True:
@@ -10,7 +13,8 @@ def main():
 *       1. Slot Machine        *
 *       2. BlackJack/21        *
 *       3. Heads or tails      *
-*       4. Exit                *
+*       4. Ride the bus        *
+*       5. Exit                *
 ********************************""")
         escolha = input("Qual sera a sua escolha?: ")
         match escolha:
@@ -21,6 +25,8 @@ def main():
             case "3":
                 HeadsOrTails(100)
             case "4":
+                RideTheBus(100)                
+            case "5":
                 print("Bye!")
                 break
             case _:

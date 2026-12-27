@@ -203,7 +203,3 @@ def BlackJack(money):
                         valorDealer = 0
                         valorPlayer = 0
                         break
-
-
-if __name__ == "__main__":
-    BlackJack(100)

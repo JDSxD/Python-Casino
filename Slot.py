@@ -70,6 +70,3 @@ def Slot(money):
 
             case "2":
                 break
-
-if __name__ == "__main__":
-    Slot(100)
