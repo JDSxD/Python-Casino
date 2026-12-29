@@ -30,12 +30,15 @@ def Slot(money):
                     time.sleep(1)
                     os.system('cls' if os.name == 'nt' else 'clear')
                     continue
+                
                 bet = int(bet)
+
                 if bet > money:
                     print("Insuficient founds")
                     time.sleep(1)
                     os.system('cls' if os.name == 'nt' else 'clear')
                     continue
+
                 if bet <= 0:
                     print("Bet must be greater than zero.")
                     time.sleep(1)
@@ -51,6 +54,7 @@ def Slot(money):
                 print(f"****************************")
                 print(f"|  {s1}  |  {s2}  |  {s3}  |")
                 print(f"****************************")
+
                 if s1 == "🍓" and s2 == "🍓" and s3 == "🍓":
                     money += bet*2
                     print("Jackpot, bet multiplyed by 2 was added to your money 🟢")

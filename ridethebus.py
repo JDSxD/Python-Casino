@@ -92,20 +92,25 @@ def RideTheBus(money):
             print("Bet must be greather than 0! ")
             continue
         money -= bet
+
         # Os jogos começam!
         carta01 = random.choice(baralho)[1]
         RedOrBlack = random.choice(["red", "black"])
+
         UserRedOrBlack = input(f"Red or Black? ('F' forfeit and collect ${bet}): ").lower()
         os.system('cls' if os.name == 'nt' else 'clear')
+
         while UserRedOrBlack not in ["red", "black", "f"]:
             UserRedOrBlack = input(f"Red or Black? ('F' forfeit and collect ${bet}): ").lower()
             os.system('cls' if os.name == 'nt' else 'clear')
+
         if UserRedOrBlack == 'f':
             money += bet
             print("bye")
             time.sleep(2)
             os.system('cls' if os.name == 'nt' else 'clear')
             break
+
         if UserRedOrBlack == RedOrBlack:
             print("Você venceu essa!")
             print(f"Cor: {RedOrBlack}, sua escolha: {UserRedOrBlack}")
@@ -118,19 +123,23 @@ def RideTheBus(money):
             time.sleep(2)
             os.system('cls' if os.name == 'nt' else 'clear')
             break
+
         print(f"Valor da carta anterior: {carta01}")
         carta02 = random.choice(baralho)[1]
         HigherOrlower = input(f"Higher or lower? ('F' forfeit and collect ${betmulti}): ").lower()
         os.system('cls' if os.name == 'nt' else 'clear')
+
         while HigherOrlower not in ["higher", "lower", "f"]:
             HigherOrlower = input(f"Higher or lower? ('F' forfeit and collect ${betmulti}): ").lower()
             os.system('cls' if os.name == 'nt' else 'clear')
+        
         if HigherOrlower == 'f':
             money += betmulti
             print("bye")
             time.sleep(2)
             os.system('cls' if os.name == 'nt' else 'clear')
             break
+        
         match HigherOrlower:
             case "higher":
                 if carta02 >= carta01:
@@ -145,6 +154,7 @@ def RideTheBus(money):
                     time.sleep(2)
                     os.system('cls' if os.name == 'nt' else 'clear')
                     break
+            
             case "lower":
                 if carta02 <= carta01:
                     print("Você venceu essa!")
@@ -161,8 +171,10 @@ def RideTheBus(money):
         
         carta03 = random.choice(baralho)[1]
         print(f"A carta anterior era: {carta02}\nE a primeira era: {carta01}")
+
         InsideOrOutside = input(f"Inside or outside? ('F' forfeit and collect ${betmulti}): ").lower()
         os.system('cls' if os.name == 'nt' else 'clear')
+        
         match InsideOrOutside:
             case "f":
                 money += betmulti
@@ -189,6 +201,7 @@ def RideTheBus(money):
                         break
                 time.sleep(2)
                 os.system('cls' if os.name == 'nt' else 'clear')
+            
             case "outside":
                 if carta01 > carta02:
                     if carta02 <= carta03 <= carta01:
@@ -211,9 +224,12 @@ def RideTheBus(money):
             case _:
                 print("Resposta Invalida!")
                 time.sleep(1)
+        
         carta04 = random.choice(baralho)[2]
         os.system('cls' if os.name == 'nt' else 'clear')
+        
         suit = input(f"Enter a suit (Copas, Ouros, Paus, Espadas or 'F' forfeit and collect ${betmulti}): ").lower()
+        
         match suit:
             case "copas":
                 if suit == carta04:
@@ -223,6 +239,7 @@ def RideTheBus(money):
                 else:
                     print("You lose!")
                     break
+            
             case "ouros":
                 if suit == carta04:
                     betmulti = betmulti*5
@@ -231,6 +248,7 @@ def RideTheBus(money):
                 else:
                     print("You lose!")
                     break                   
+            
             case "paus":
                 if suit == carta04:
                     betmulti = betmulti*5
@@ -239,6 +257,7 @@ def RideTheBus(money):
                 else:
                     print("You lose!")
                     break                                       
+            
             case "espadas":
                 if suit == carta04:
                     betmulti = betmulti*5
@@ -247,10 +266,12 @@ def RideTheBus(money):
                 else:
                     print("You lose!")
                     break                                       
+            
             case "f":
                 money += betmulti
                 print(f"Current: {money}")
                 break
+            
             case _:
                 print("Escolha invalida!")
                 continue

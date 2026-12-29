@@ -38,29 +38,35 @@ def HeadsOrTails(money):
             case _:
                 print("Escolha invalida!")
                 continue
+
         os.system('cls' if os.name == 'nt' else 'clear')
-        Options = ["h", "t"]
-        print("Jogando a moeda")
+        print("Fliping the coin")
         time.sleep(1)
         os.system('cls' if os.name == 'nt' else 'clear')
-        print("Jogando a moeda.")
+        print("Fliping the coin.")
         time.sleep(1)
         os.system('cls' if os.name == 'nt' else 'clear')  
-        print("Jogando a moeda..")
+        print("Fliping the coin..")
         time.sleep(1)
         os.system('cls' if os.name == 'nt' else 'clear')  
-        print("Jogando a moeda...")
+        print("Fliping the coin...")
+
         time.sleep(1)
         os.system('cls' if os.name == 'nt' else 'clear')        
-        EscolhaAleatoria = random.choice(Options)
+        EscolhaAleatoria = random.choice(["h", "t"])
+
         if EscolhaAleatoria == escolhaUser:
             print("You win! 🟢")
             print(f"{bet*2}$ was added to your acount.")
             money += bet*2
-            time.sleep(1)
+            time.sleep(2)
             os.system('cls' if os.name == 'nt' else 'clear') 
+
         else:
             print("You lose! 🔴")
             print(f"-{bet}")
-            time.sleep(1)
+            time.sleep(2)
             os.system('cls' if os.name == 'nt' else 'clear') 
+
+if __name__ == "__main__":
+    HeadsOrTails(100)

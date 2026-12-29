@@ -3,7 +3,7 @@ from BlackJack import *
 from HeadsOrTails import *
 from ridethebus import *
 
-# Don't gamble PLS i do not suport this!
+# Don't gamble PLS. I DO NOT SUPORT GAMBLING!
 
 def main():
     while True:

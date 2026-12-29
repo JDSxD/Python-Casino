@@ -86,6 +86,7 @@ def BlackJack(money):
         print("***** Python BlackJack *****")
         print(f"Current: {money}$")
         bet = input("Enter Your bet (Q to quit): ").lower()
+
         if bet == "q":
             break
         os.system('cls' if os.name == 'nt' else 'clear')
@@ -94,7 +95,9 @@ def BlackJack(money):
             time.sleep(1)
             os.system('cls' if os.name == 'nt' else 'clear')
             continue
+
         bet = int(bet)
+
         if bet > money:
             print("Insuficient Founds")
             time.sleep(1)
@@ -106,6 +109,7 @@ def BlackJack(money):
             os.system('cls' if os.name == 'nt' else 'clear')
             continue
         money -= bet
+
         # Começa os jogos!
         valorDealer += random.choice(baralho)[1]
         valorPlayer += random.choice(baralho)[1]
@@ -203,3 +207,6 @@ def BlackJack(money):
                         valorDealer = 0
                         valorPlayer = 0
                         break
+
+if __name__ == "__main__":
+    BlackJack(100)
